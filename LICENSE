@@ -1,0 +1,45 @@
+MIT License
+
+Copyright (c) 2026 Chagkrit
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+═══════════════════════════════════════════════════════════════════════════════
+ADDITIONAL DISCLAIMER (Educational Use Only)
+═══════════════════════════════════════════════════════════════════════════════
+
+This plugin is for educational purposes only. It is NOT financial advice and
+does NOT constitute a recommendation to buy, sell, or hold any security or
+option contract. Options trading involves substantial risk of loss, including:
+
+- 100% loss of premium paid on long options
+- Assignment of underlying shares at strikes far above current market on
+  short put positions
+- Forced sale of shares far below market peak on short call positions
+- Margin calls and forced liquidations on positions exceeding cash collateral
+
+The source materials (Earth Evans field guides on CSP/CC and Long Call/Put)
+are educational and not investment advice. The plugin distills those guides
+into structured workflows but does not replace consultation with a licensed
+financial advisor.
+
+You are solely responsible for your trading decisions. Past performance does
+not guarantee future results. Understand your broker's margin/risk policies,
+your local tax treatment of options gains, and your personal risk capacity
+before placing any trade.

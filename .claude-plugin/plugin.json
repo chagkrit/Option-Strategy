@@ -1,0 +1,28 @@
+{
+  "name": "option-strategy",
+  "version": "1.0.0",
+  "description": "Bilingual Thai-English plugin for retail option trading on US stocks (Dime!/Webull TH). Covers Cash-Secured Put, Covered Call, Wheel Strategy, Long Call, Long Put, strategy selection, and Greeks/risk analysis. Distilled from Earth Evans field guides.",
+  "author": {
+    "name": "Chagkrit",
+    "email": "nansurg7@gmail.com",
+    "url": "https://github.com/chagkrit"
+  },
+  "homepage": "https://github.com/chagkrit/Option-Strategy",
+  "repository": "https://github.com/chagkrit/Option-Strategy",
+  "license": "MIT",
+  "keywords": [
+    "options",
+    "trading",
+    "cash-secured-put",
+    "covered-call",
+    "wheel-strategy",
+    "long-call",
+    "long-put",
+    "greeks",
+    "thai",
+    "bilingual",
+    "retail-investing",
+    "dime",
+    "webull"
+  ]
+}
